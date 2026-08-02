@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "acoin-ledger"
+version = "0.1.0"
+description = "Auditable double-entry ledger for Afterlife Neogenesis."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+acoin-demo = "acoin.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["acoin*"]
